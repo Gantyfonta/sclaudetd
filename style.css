@@ -1,0 +1,3 @@
+body{margin:0;padding:12px;background:#1d3a3f;color:#f3ead2;font:15px system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px}
+canvas{max-width:100%;height:auto;align-self:start;cursor:pointer}aside{width:280px}button,select{margin:2px;padding:6px 9px}button.on{background:#f2b33d}
+#dev{width:100%}#dev[hidden]{display:none}textarea{width:100%;height:220px}

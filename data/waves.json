@@ -1,0 +1,4 @@
+{"startGold":300,"lives":20,"clearBonus":30,"bonusPerWave":5,"interestRate":0.05,"interestCap":50,"sellRefund":0.7,
+"waves":[[{"enemy":"mite","count":8,"gap":0.9}],[{"enemy":"mite","count":10,"gap":0.7},{"enemy":"skitter","count":4,"gap":0.6}],
+[{"enemy":"shell","count":4,"gap":1.5},{"enemy":"skitter","count":8,"gap":0.5}],[{"enemy":"titan","count":1,"gap":1}]],
+"endless":{"hpGrowth":1.14,"countGrowth":1.08,"bountyGrowth":1.03}}

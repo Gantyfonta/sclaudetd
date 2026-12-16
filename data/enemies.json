@@ -1,0 +1,6 @@
+{
+"mite":{"name":"Mite","hp":30,"speed":1.3,"bounty":6,"leak":1,"resist":{}},
+"skitter":{"name":"Skitter","hp":22,"speed":2.3,"bounty":7,"leak":1,"resist":{"slow":0.3}},
+"shell":{"name":"Shellback","hp":120,"speed":0.8,"bounty":15,"leak":2,"resist":{"damage":0.2,"knockback":0.5}},
+"titan":{"name":"Mossback Titan","hp":900,"speed":0.6,"bounty":120,"leak":10,"resist":{"stun":0.7,"knockback":0.9,"slow":0.4}}
+}

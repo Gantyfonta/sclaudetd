@@ -1,0 +1,14 @@
+{
+"bolt":{"name":"Bolt Turret","cost":100,"stats":{"damage":12,"range":2.5,"cooldown":0.6},"paths":[
+ [{"name":"Heavy bolts","cost":90,"add":{"damage":14}},{"name":"Rail shot","cost":220,"add":{"damage":50,"range":1,"cooldown":0.3}}],
+ [{"name":"Shrapnel","cost":110,"add":{"aoeRadius":0.8}},{"name":"Burning shards","cost":200,"add":{"dotDps":10,"dotDuration":3}}]]},
+"thumper":{"name":"Thumper","cost":160,"stats":{"damage":20,"range":2,"cooldown":1.4,"aoeRadius":1},"paths":[
+ [{"name":"Wide blast","cost":130,"add":{"aoeRadius":0.5,"damage":8}},{"name":"Quake","cost":260,"add":{"damage":30,"stunChance":0.25,"stunDuration":0.8}}],
+ [{"name":"Shove","cost":120,"add":{"knockbackChance":0.25,"knockbackDistance":0.6}},{"name":"Gale","cost":240,"add":{"knockbackChance":0.2,"knockbackDistance":0.4,"cooldown":-0.3}}]]},
+"frost":{"name":"Chill Spire","cost":130,"stats":{"damage":4,"range":2.2,"cooldown":0.9,"slowPercent":0.3,"slowDuration":1.5},"paths":[
+ [{"name":"Deep cold","cost":100,"add":{"slowPercent":0.2}},{"name":"Flash freeze","cost":230,"add":{"stunChance":0.2,"stunDuration":1}}],
+ [{"name":"Mist","cost":120,"add":{"aoeRadius":0.9}},{"name":"Acid rain","cost":210,"add":{"dotDps":12,"dotDuration":2}}]]},
+"beacon":{"name":"Rally Beacon","cost":180,"stats":{"buffRange":1.5,"buffDamagePercent":0.2},"paths":[
+ [{"name":"War drum","cost":160,"add":{"buffDamagePercent":0.15}},{"name":"Anthem","cost":300,"add":{"buffDamagePercent":0.25}}],
+ [{"name":"Tall mast","cost":100,"add":{"buffRange":0.7}},{"name":"Metronome","cost":280,"add":{"buffSpeedPercent":0.2}}]]}
+}
